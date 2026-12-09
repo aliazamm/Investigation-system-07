@@ -1,4 +1,4 @@
-package com.personalmember.app
+package com.Investigationsystem07.app
 
 import android.app.Activity
 import android.os.Bundle
@@ -20,7 +20,7 @@ class MainActivity : Activity() {
     private var uploadCallback: ValueCallback<Array<Uri>>? = null
 
     private val homeUrl =
-        "https://script.google.com/macros/s/AKfycbxx-mevRhYyly9P3cS-RbNsL437lPbEuJ2MTWrySfNF3oPoLBlKNyJhVhBI5HmXySEu/exec"
+        "https://script.google.com/macros/s/AKfycbynErmnq3mZu-JMvGi4KUrhm5Rb46YBRpRFSusR8YGEN0hbxYiLqPfc833fv2fjZV6nMw/exec"
 
     companion object {
         private const val FILE_CHOOSER_REQUEST = 1001
